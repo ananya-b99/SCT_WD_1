@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bloom & Wander</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Josefin+Sans:wght@200;300;400&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <nav id="mainNav">
+        <a href="#" class="nav-logo">bloom & wander</a>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#about">About</a></li>
+            <li><a href="#offerings">Offerings</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+
+        <!-- botanical blobs -->
+        <svg class="hero-blob blob-tl" viewBox="0 0 280 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M60 20 Q120 -10 180 30 Q240 70 250 140 Q260 210 200 240 Q140 270 80 250 Q20 230 10 160 Q0 90 60 20Z" fill="#b6c9a0" opacity="0.5"/>
+        <circle cx="140" cy="90" r="18" fill="#8faa8b" opacity="0.4"/>
+        <line x1="140" y1="108" x2="140" y2="160" stroke="#8faa8b" stroke-width="2" opacity="0.5"/>
+        <ellipse cx="120" cy="145" rx="22" ry="12" fill="#b6c9a0" opacity="0.5" transform="rotate(-30 120 145)"/>
+        <ellipse cx="162" cy="138" rx="22" ry="12" fill="#b6c9a0" opacity="0.5" transform="rotate(30 162 138)"/>
+    </svg>
+
+        <svg class="hero-blob blob-br" viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M80 10 Q170 -5 230 60 Q290 125 270 210 Q250 295 160 290 Q70 285 30 200 Q-10 115 80 10Z" fill="#e8c4b0" opacity="0.45"/>
+        <path d="M150 60 Q180 100 150 130 Q120 100 150 60Z" fill="#c9848a" opacity="0.35"/>
+        <path d="M150 130 Q190 150 185 185 Q150 165 150 130Z" fill="#c9848a" opacity="0.3"/>
+        <path d="M150 130 Q110 150 115 185 Q150 165 150 130Z" fill="#c9848a" opacity="0.3"/>
+    </svg>
+
+        <svg class="hero-blob blob-mid" viewBox="0 0 180 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <line x1="90" y1="0" x2="90" y2="300" stroke="#b9adc7" stroke-width="2" opacity="0.6"/>
+        <ellipse cx="70" cy="80" rx="28" ry="14" fill="#b9adc7" opacity="0.45" transform="rotate(-20 70 80)"/>
+        <ellipse cx="112" cy="140" rx="28" ry="14" fill="#b9adc7" opacity="0.45" transform="rotate(20 112 140)"/>
+        <ellipse cx="68" cy="200" rx="28" ry="14" fill="#b9adc7" opacity="0.45" transform="rotate(-15 68 200)"/>
+    </svg>
+
+        <span class="hero-tag">✦ Handmade with heart</span>
+
+        <h1>
+            A gentle life,<br>
+            <em>beautifully lived</em>
+        </h1>
+
+        <p>
+            Slow mornings, wildflower fields, and little moments worth cherishing. Welcome to a space where nature and sweetness bloom together.
+        </p>
+
+        <div class="hero-cta">
+            <a href="#offerings" class="btn-primary">Explore Offerings</a>
+            <a href="#gallery" class="btn-ghost">See Gallery</a>
+        </div>
+    </section>
+
+    <!-- CARDS -->
+    <section class="cards-section" id="about">
+
+        <div class="cards-header reveal">
+            <span class="section-label">✦ What we offer</span>
+            <h2>Simple joys, <em>crafted with care</em></h2>
+        </div>
+
+        <div class="cards-grid" id="offerings">
+
+            <div class="card reveal">
+                <div class="card-icon">🌿</div>
+                <h3>Herb & Garden</h3>
+                <p>
+                    Curated seed packets, pressed botanical prints, and hand-blended herbal teas.
+                </p>
+            </div>
+
+            <div class="card reveal" style="transition-delay:0.12s">
+                <div class="card-icon">🕯️</div>
+                <h3>Home & Hearth</h3>
+                <p>
+                    Beeswax candles, linen pouches, and woven baskets to make every corner cosy.
+                </p>
+            </div>
+
+            <div class="card reveal" style="transition-delay:0.24s">
+                <div class="card-icon">🍓</div>
+                <h3>Pantry Preserve</h3>
+                <p>
+                    Small-batch jams, wildflower honey, and foraged recipes passed down through generations.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- BANNER -->
+    <section class="banner reveal">
+        <h2>Join the cottage collective 🌸</h2>
+
+        <p>
+            Letters, recipes, and seasonal musings — delivered softly to your inbox.
+        </p>
+
+        <a href="#" class="btn-primary">Subscribe for free</a>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery-section" id="gallery">
+
+        <div class="gallery-header reveal">
+            <span class="section-label">✦ From the garden</span>
+            <h2>Moments in bloom</h2>
+        </div>
+
+        <div class="mosaic reveal">
+
+            <div class="mosaic-item">
+                <div class="mosaic-bg m1">🌷</div>
+                <span class="mosaic-label">Spring harvest</span>
+            </div>
+
+            <div class="mosaic-item">
+                <div class="mosaic-bg m2">🌿</div>
+                <span class="mosaic-label">Morning herbs</span>
+            </div>
+
+            <div class="mosaic-item">
+                <div class="mosaic-bg m3">🫐</div>
+                <span class="mosaic-label">Berry season</span>
+            </div>
+
+            <div class="mosaic-item">
+                <div class="mosaic-bg m4">🍯</div>
+                <span class="mosaic-label">Golden honey</span>
+            </div>
+
+            <div class="mosaic-item">
+                <div class="mosaic-bg m5">🌊</div>
+                <span class="mosaic-label">Still waters</span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- TESTIMONIAL -->
+    <section class="testimonial-section" id="contact">
+        <div class="reveal">
+            <blockquote>
+                "It feels like stepping into a warm afternoon dream — lavender, linen, and the softest light."
+            </blockquote>
+
+            <cite>— Eleanor W., Somerset</cite>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <span class="footer-logo">bloom & wander</span>
+        <p>Made with wildflowers & wonder · © 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
